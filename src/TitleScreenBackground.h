@@ -3,7 +3,7 @@
 
 #include "video.h"
 #include "misc.h"
-#include "common.h"
+#include "Common.h"
 #include "CImage.h"
 
 #define NumColsRandomBackground (int)((ScreenWidth/(320 * xscale))*2) //320 = width quarter size game screen preview
